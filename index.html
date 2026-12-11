@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tickoff | To-Do List</title>
+<meta name="description" content="A to-do list that saves your tasks in your browser.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&amp;family=Unbounded:wght@700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1><span aria-hidden="true">✅</span> Tickoff</h1>
+  <form id="addForm">
+    <input id="newTask" aria-label="New task" placeholder="What needs doing?" maxlength="200" required>
+    <button>Add task</button>
+  </form>
+  <div id="filters" role="group" aria-label="Filter tasks">
+    <button type="button" data-filter="all">All</button>
+    <button type="button" data-filter="active">Active</button>
+    <button type="button" data-filter="completed">Completed</button>
+  </div>
+  <ul id="list"></ul>
+  <p id="empty"></p>
+  <footer>
+    <span id="count" role="status"></span>
+    <button type="button" id="clear">Clear completed</button>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

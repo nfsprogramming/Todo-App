@@ -1,0 +1,23 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and environment files
+*.log
+.env
+.env.*
+
+# Build / release artifacts
+dist/
+build/
+release/
+*.zip
+checksums.txt
+RELEASE_NOTES.md
